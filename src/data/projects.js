@@ -28,6 +28,13 @@ export const projects = [
     image: "/Images/kodingkaksha.png",
   },
   {
+    name: "Advocates Web",
+    description: "A modern landing page for advocates, built with React.",
+    technologies: ["React"],
+    live: "https://advocate-landing.netlify.app",
+    image: "/Images/Advocate.jpeg",
+  },
+  {
     name: "Decodify",
     subtitle: "Code explainer",
     description: "An Ai code explainer use gemini API for responses",

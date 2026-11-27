@@ -23,7 +23,9 @@ function ProjectCard({ project, index }) {
         </div>
         <div className="project-links">
           <a className="project-link" href={project.live} target="_blank" rel="noreferrer">Live project <span>↗</span></a>
-          <a className="project-link" href={project.github} target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+          {project.github && (
+            <a className="project-link" href={project.github} target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+          )}
         </div>
       </div>
     </article>

@@ -1,12 +1,12 @@
 html[data-theme="light"] {
   color-scheme: light;
-  color: #2b2039;
+  color: #211637;
   background: #faf8ff;
   --bg: #faf8ff;
   --panel: #f1ebfa;
-  --text: #2b2039;
-  --muted: #665d73;
-  --purple: #8052c8;
+  --text: #211637;
+  --muted: #514765;
+  --purple: #5e32b9;
   --border: rgba(92, 62, 137, 0.2);
 }
 
@@ -15,7 +15,7 @@ html[data-theme="light"] body {
 }
 
 html[data-theme="light"] ::selection {
-  background: #8052c8;
+  background: #5e32b9;
   color: #fff;
 }
 
@@ -34,14 +34,14 @@ html[data-theme="light"] .nav-contact {
 }
 
 html[data-theme="light"] .button-primary {
-  background: linear-gradient(135deg, #a77be9, #8d61d2);
-  border-color: #8d61d2;
+  background: linear-gradient(135deg, #693bc7, #5127a8);
+  border-color: #5127a8;
   color: #fff;
   box-shadow: 0 8px 22px #8052c82b;
 }
 
 html[data-theme="light"] .button-primary:hover {
-  background: linear-gradient(135deg, #b58df0, #986cdb);
+  background: linear-gradient(135deg, #5830af, #432085);
 }
 
 html[data-theme="light"] .button-quiet {
@@ -50,14 +50,14 @@ html[data-theme="light"] .button-quiet {
 
 html[data-theme="light"] .eyebrow,
 html[data-theme="light"] .section-label,
-html[data-theme="light"] .scroll-note,
+html[data-theme="light"] .hero .scroll-note,
 html[data-theme="light"] .art-caption,
 html[data-theme="light"] .experience-kicker,
 html[data-theme="light"] .experience-card-number,
 html[data-theme="light"] .experience-date,
 html[data-theme="light"] .site-footer p,
 html[data-theme="light"] .site-footer > a:last-child {
-  color: #766a85;
+  color: #574965;
 }
 
 html[data-theme="light"] .hero-intro strong,
@@ -84,7 +84,7 @@ html[data-theme="light"] .landing-peek {
 }
 
 html[data-theme="light"] .code-card b {
-  color: #568057;
+  color: #306438;
 }
 
 html[data-theme="light"] .hero-art .orbit {
@@ -115,7 +115,7 @@ html[data-theme="light"] .projects .project-fallback small,
 html[data-theme="light"] .projects .project-info h3 small,
 html[data-theme="light"] .projects .landing-carousel-meta > span,
 html[data-theme="light"] .projects .landing-position {
-  color: #746581;
+  color: #574965;
 }
 
 html[data-theme="light"] .projects .tag-row span {
@@ -144,7 +144,7 @@ html[data-theme="light"] .landing-carousel::after {
 
 html[data-theme="light"] .landing-arrow,
 html[data-theme="light"] .carousel-arrow {
-  border-color: #8e6ac866;
+  border-color: #9d87bc;
   background: #f7f1ff;
   color: #543477;
   box-shadow: 0 8px 24px #57427524;
@@ -157,12 +157,12 @@ html[data-theme="light"] .carousel-arrow:hover {
 
 html[data-theme="light"] .landing-dots button,
 html[data-theme="light"] .carousel-dots button {
-  background: #c7b9d8;
+  background: #8875a5;
 }
 
 html[data-theme="light"] .landing-dots button.active,
 html[data-theme="light"] .carousel-dots button.active {
-  background: #8052c8;
+  background: #5e32b9;
 }
 
 html[data-theme="light"] .experience-company,
@@ -186,7 +186,7 @@ html[data-theme="light"] .skill-placeholder {
 }
 
 html[data-theme="light"] .skill-placeholder small {
-  color: #766a85;
+  color: #574965;
 }
 
 html[data-theme="light"] .experience-card-icon {
@@ -225,13 +225,13 @@ html[data-theme="light"] .form-footer p {
 
 html[data-theme="light"] .contact-form input,
 html[data-theme="light"] .contact-form textarea {
-  border-color: #8a6daa55;
+  border-color: #8875a5;
   color: #30223f;
 }
 
 html[data-theme="light"] .contact-form input::placeholder,
 html[data-theme="light"] .contact-form textarea::placeholder {
-  color: #897d96;
+  color: #695c7d;
 }
 
 html[data-theme="light"] .contact-form label:focus-within {
@@ -257,4 +257,16 @@ html[data-theme="light"] .cursor-follower {
 html[data-theme="light"] .cursor-follower span {
   background: #eee5f8;
   color: #5b388b;
+}
+
+html[data-theme="light"] .projects .landing-position {
+  color: #574965 !important;
+}
+
+html[data-theme="light"] .code-card p span {
+  color: var(--purple);
+}
+
+html[data-theme="light"] :focus-visible {
+  outline-color: var(--purple);
 }
