@@ -102,12 +102,12 @@ export const projects = [
     image: "/Images/digitalclub.jpg",
   },
   {
-    name: "Todo-List",
-    description: "React-based to-do list.",
+    name: "Sticky Notes",
+    description: "React-based sticky notes application.",
     technologies: ["React", "HTML", "CSS", "Figma"],
     github: "https://github.com/priyanshu8851/TodoList",
-    live: "https://react-todo-priyanshu.netlify.app/",
-    image: "/Images/todo.png",
+    live: "https://myreactstickynotes.netlify.app",
+    image: "/Images/stickynotes.png",
   },
   
 ];
